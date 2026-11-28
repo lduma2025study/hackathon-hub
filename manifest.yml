@@ -1,0 +1,20 @@
+modules:
+  jira:projectPage:
+        - key: hackathon-hub
+      title: Hackathon Hub
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+  function:
+        - key: resolver
+      handler: index.run
+resources:
+    - key: main
+    path: src/frontend/index.jsx
+app:
+  id: ari:cloud:ecosystem::app/00000000-0000-0000-0000-000000000000
+  name: Hackathon Hub
+permissions:
+  scopes:
+        - read:jira-work
